@@ -20,6 +20,10 @@
 
 ![image](https://github.com/user-attachments/assets/793e564d-5b7a-44bb-b380-e091f71a361f)
 
-8.Configured the username and email-ID in the git: 
+8.Configured the username and email-ID into the git: 
 
 ![image](https://github.com/user-attachments/assets/ae8c45d6-210b-4b96-b991-ba711b63c527)
+
+9.committed the added text file:
+
+![image](https://github.com/user-attachments/assets/0b896522-cb7d-4502-9c50-fce72b002ae0)
