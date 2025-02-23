@@ -15,3 +15,8 @@
 6.Created text document:
 
 ![image](https://github.com/user-attachments/assets/7571c21f-3fb5-404a-8d19-2aca700d7c43)
+
+7.Added the text document to git:
+
+![image](https://github.com/user-attachments/assets/793e564d-5b7a-44bb-b380-e091f71a361f)
+
