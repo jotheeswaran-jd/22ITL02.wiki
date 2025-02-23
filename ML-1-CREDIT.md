@@ -14,4 +14,4 @@
 
 6.Created text document:
 
-![image](https://github.com/user-attachments/assets/62a099a7-cc7f-4388-940a-56ebc3636844)
+![image](https://github.com/user-attachments/assets/7571c21f-3fb5-404a-8d19-2aca700d7c43)
