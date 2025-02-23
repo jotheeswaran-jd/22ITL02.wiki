@@ -20,3 +20,6 @@
 
 ![image](https://github.com/user-attachments/assets/793e564d-5b7a-44bb-b380-e091f71a361f)
 
+8.Configured the username and email-ID in the git: 
+
+![image](https://github.com/user-attachments/assets/ae8c45d6-210b-4b96-b991-ba711b63c527)
