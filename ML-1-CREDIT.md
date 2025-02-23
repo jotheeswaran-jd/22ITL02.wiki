@@ -36,3 +36,8 @@
 
 ![image](https://github.com/user-attachments/assets/df904ead-1d0d-45db-add9-44fa3925d5a2)
 
+12.File pushed from git to GitHub:
+
+![image](https://github.com/user-attachments/assets/3af90681-7245-4d2e-85fc-02933c4ff176)
+ 
+
