@@ -27,3 +27,8 @@
 9.committed the added text file:
 
 ![image](https://github.com/user-attachments/assets/0b896522-cb7d-4502-9c50-fce72b002ae0)
+
+10.Git log:
+
+![image](https://github.com/user-attachments/assets/3eb8e6b3-369c-4770-ba0d-8091967fe828)
+
