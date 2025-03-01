@@ -1,4 +1,4 @@
-1. Docker desktop signed in:
+1.Docker desktop signed in:
 
 ![image](https://github.com/user-attachments/assets/2d31177c-a6f9-4ee1-acc5-c3dd9992093d)
 
@@ -37,3 +37,20 @@
 10.to delete a docker container:
 
 ![image](https://github.com/user-attachments/assets/d439716c-611d-4a3f-9d5d-82d3489d0ae0)
+
+11.Docker pulled (getting-started):
+
+![image](https://github.com/user-attachments/assets/5d538314-696f-4016-8cba-2dd6491687cb)
+
+12.Docker run in background:
+
+![image](https://github.com/user-attachments/assets/458f7009-0d25-46bd-bfdf-420edcf0a655)
+
+13.To run the web application in the container in localhost port:
+
+![image](https://github.com/user-attachments/assets/13b5e51c-dc21-4400-8998-84a477bba005)
+
+14.Localhost Port created:
+
+![image](https://github.com/user-attachments/assets/07bbf1a7-5d43-4356-815e-e2c55baea31d)
+
