@@ -62,4 +62,13 @@
 
 ![image](https://github.com/user-attachments/assets/3e862ee2-cac1-48ca-af23-c1fd34d3178f)
 
-17.
+17.Python installed:
+
+![image](https://github.com/user-attachments/assets/8fddf0bd-e8f4-46e0-a05c-d484a4178029)
+
+18.Python program created and executed:
+
+![image](https://github.com/user-attachments/assets/279494f2-41de-4d2c-9c6b-8fa580012c9c)
+
+![image](https://github.com/user-attachments/assets/37c3a0a8-c3af-4884-8d3f-b2275471f067)
+
