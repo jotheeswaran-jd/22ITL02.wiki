@@ -54,3 +54,12 @@
 
 ![image](https://github.com/user-attachments/assets/07bbf1a7-5d43-4356-815e-e2c55baea31d)
 
+15.Docker login:
+
+![image](https://github.com/user-attachments/assets/bde342e2-048a-4169-87d6-2177e00d9b79)
+
+16.Docker logout:
+
+![image](https://github.com/user-attachments/assets/3e862ee2-cac1-48ca-af23-c1fd34d3178f)
+
+17.
