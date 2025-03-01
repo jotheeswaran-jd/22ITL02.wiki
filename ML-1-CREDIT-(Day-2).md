@@ -17,3 +17,12 @@
 5.Pulled docker image(hello-world):
 
 ![image](https://github.com/user-attachments/assets/bc5911db-9e0c-4125-b760-9e99c6f2ce52)
+
+6.Deleted nginx docker image:
+
+![image](https://github.com/user-attachments/assets/e6f2587a-930d-4537-93f1-03a8a6a72207)
+
+7.Run docker Image hello-world:
+
+![image](https://github.com/user-attachments/assets/19bbc8d5-a35d-478d-b175-afc36188ef2b)
+
