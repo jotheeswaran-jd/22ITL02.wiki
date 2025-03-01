@@ -26,3 +26,14 @@
 
 ![image](https://github.com/user-attachments/assets/19bbc8d5-a35d-478d-b175-afc36188ef2b)
 
+8.To view Docker container:
+
+![image](https://github.com/user-attachments/assets/97d65d7f-aed4-498f-8c9a-d58a7c3d77eb)
+
+9.To view created docker containers:
+
+![image](https://github.com/user-attachments/assets/6ff11461-8c0e-4737-a620-a0ad6ccb2fb9)
+
+10.to delete a docker container:
+
+![image](https://github.com/user-attachments/assets/d439716c-611d-4a3f-9d5d-82d3489d0ae0)
