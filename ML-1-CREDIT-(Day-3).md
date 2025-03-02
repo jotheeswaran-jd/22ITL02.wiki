@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/076b10ba-4b25-4bc8-ba1f-20af30c8d8bb)
 
-5.Images pushed to Docker:
+5.Pushed images to Docker:
 
 ![image](https://github.com/user-attachments/assets/12637e99-b0f9-4caf-b2f6-fbaf8ffa3065)
 
