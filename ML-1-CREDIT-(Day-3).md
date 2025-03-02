@@ -10,5 +10,11 @@
 
 ![image](https://github.com/user-attachments/assets/eab11651-6fb1-44ee-a09f-ffab220cff35)
 
-4.Image created:
+4.Docker login:
+
+![image](https://github.com/user-attachments/assets/076b10ba-4b25-4bc8-ba1f-20af30c8d8bb)
+
+5.Images pushed to Docker:
+
+![image](https://github.com/user-attachments/assets/12637e99-b0f9-4caf-b2f6-fbaf8ffa3065)
 
