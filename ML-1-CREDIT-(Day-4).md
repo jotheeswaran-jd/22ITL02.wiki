@@ -24,4 +24,4 @@
 
 7.Runned docker-pipeline.yml:
 
-![image](https://github.com/user-attachments/assets/fdd5024d-ed37-4a16-b63b-ee0ed15389c7)
+![image](https://github.com/user-attachments/assets/72fb990c-f62b-40b0-bee9-0faa166cc901)
