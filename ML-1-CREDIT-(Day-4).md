@@ -20,7 +20,7 @@
 
 6.docker-pipeline.yml file created:
 
-![image](https://github.com/user-attachments/assets/f60869de-8a93-482a-a0f7-6504374dcd91)
+![image](https://github.com/user-attachments/assets/cb1b7e88-5dd3-4663-a559-35fbb44da8a2)
 
 7.Runned docker-pipeline.yml:
 
