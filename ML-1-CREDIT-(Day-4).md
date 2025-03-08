@@ -13,3 +13,10 @@
 4.hello-world.yml file created
 
 ![image](https://github.com/user-attachments/assets/c77aba28-2634-4b22-9946-d7ab73f94d33)
+
+5.runned hello-world.yml:
+
+![image](https://github.com/user-attachments/assets/51f1f72a-9b56-4924-a013-404050a90e88)
+
+6.docker-pipeline.yml file created:
+
