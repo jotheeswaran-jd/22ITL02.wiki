@@ -20,3 +20,5 @@
 
 6.docker-pipeline.yml file created:
 
+![image](https://github.com/user-attachments/assets/f60869de-8a93-482a-a0f7-6504374dcd91)
+
