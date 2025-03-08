@@ -22,3 +22,6 @@
 
 ![image](https://github.com/user-attachments/assets/f60869de-8a93-482a-a0f7-6504374dcd91)
 
+7.Runned docker-pipeline.yml:
+
+![image](https://github.com/user-attachments/assets/fdd5024d-ed37-4a16-b63b-ee0ed15389c7)
